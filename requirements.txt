@@ -1,0 +1,14 @@
+# requirements.txt
+streamlit
+pandas
+scikit-learn
+joblib
+shap
+matplotlib
+lime
+openai
+python-dotenv
+xhtml2pdf
+Pillow
+xgboost
+markdown
